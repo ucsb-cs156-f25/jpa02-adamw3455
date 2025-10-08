@@ -39,9 +39,9 @@ public class DeveloperTest {
         team.addMember("Dylan C.");
         team.addMember("Joshua C.");
         team.addMember("Tarang S.");
-        team.addMember("Adam W.");
+        team.addMember("Adam Yitao W.");
         team.addMember("Terry Z.");
-        team.addMember("Allen W.");
+        team.addMember("Chenchang W.");
         assertEquals(team, Developer.getTeam());
     }
 }
