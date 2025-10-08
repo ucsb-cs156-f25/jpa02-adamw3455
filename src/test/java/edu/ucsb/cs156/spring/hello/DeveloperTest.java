@@ -8,6 +8,9 @@ import java.lang.reflect.Modifier;
 
 import org.junit.jupiter.api.Test;
 
+import java.util.Arrays;
+import java.util.HashSet;
+
 public class DeveloperTest {
 
     @Test
@@ -22,12 +25,23 @@ public class DeveloperTest {
 
     @Test
     public void getName_returns_correct_name() {
-        // TODO: Replace Chris G. with your name as shown on
-        // <https://bit.ly/cs156-f25-teams>
-        assertEquals("Chris G.", Developer.getName());
+        assertEquals("Adam W.", Developer.getName());
     }
 
-    // TODO: Add additional tests as needed to get to 100% jacoco line coverage, and
-    // 100% mutation coverage (all mutants timed out or killed)
+    @Test
+    public void getGithubId_returns_correct_id() {
+        assertEquals("adamw3455", Developer.getGithubId());
+    }
 
+    @Test
+    public void getTeam_returns_correct_team() {
+        Team team = new Team("f25-03");
+        team.addMember("Dylan C.");
+        team.addMember("Joshua C.");
+        team.addMember("Tarang S.");
+        team.addMember("Adam W.");
+        team.addMember("Terry Z.");
+        team.addMember("Allen W.");
+        assertEquals(team, Developer.getTeam());
+    }
 }
